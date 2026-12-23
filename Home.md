@@ -16,7 +16,7 @@ Linux, or as a Podman container.
 
 > This page lists what the tool can do. For installation, configuration keys and
 > security internals, see the `README` and `CONTAINER.install` docs that ship with
-> the package. Reflects **v1.4.4**.
+> the package. Reflects **v1.4.5**.
 
 ---
 
@@ -34,6 +34,7 @@ shown. Each tile is bookmarkable (`?tool=<id>`) and opens its own form.
 | **Check a live server** | Open a TLS connection to `host:port` and inspect the chain the server actually serves; optionally **enumerate supported protocols & ciphers** (opt-in) |
 | **CMS / PKCS#7** | Inspect a CMS / PKCS#7 message — type, algorithms, signers, recipients and embedded certificates (structural view only) |
 | **Cisco config** | Extract the certificates embedded as hex DER in a Cisco IOS / IOS-XE / ASA configuration (paste or upload) and decode them like any PEM, with per-certificate PEM/DER download |
+| **SSH Key-tools** | Generate or convert SSH keys (RSA / DSA / ECDSA / Ed25519 / Ed448) in OpenSSH and PuTTY `.ppk` (v2/v3) format with an optional passphrase — CryptX-only, no `ssh-keygen`/`puttygen`. Default type **RSA 4096** with a dated key-type advisory (Dec 2026 EC guidance; no type tagged "recommended"). Key-type-dependent options and deprecation warnings (DSA removed from OpenSSH 10; Ed448 is PuTTY/RFC 8709, not OpenSSH). Progress spinner during keygen/convert. On by default (`ENABLE_SSH_KEY`; set `0` to hide), HTTPS-only; PPK v3 encryption uses `Crypt::Argon2` |
 | **Trust Store Viewer** | Browse the public root stores (incl. distrusted) and your enterprise CAs; view any cert, download PEM |
 | **Cached CA Viewer** | Browse the harvested intermediates/roots used to complete chains; view any cert, download PEM |
 | **JWK / JWKS** | Inspect a JSON Web Key or key set — type, curve/RSA size, exponent, `use`/`alg`/`kid`/`key_ops`, **RFC 7638 thumbprint**, private/secret detection, and any embedded **`x5c`** chain decoded + trust-checked with an **exact-SPKI certificate binding** and `x5t`/`x5t#S256` verification (needs `JSON::PP`) |
@@ -486,7 +487,7 @@ behind your network ACL.)*
 
 # Main screen - tools selection
 
-<img width="939" alt="image" src="https://github.com/user-attachments/assets/b630dbae-957c-4fa5-b6dc-10c354a4df46" />
+<img width="1798" alt="image" src="https://github.com/user-attachments/assets/915b19d2-5967-4ebc-8aa5-94c1906b112c" />
 
 # Check a certificate
 
@@ -494,6 +495,6 @@ behind your network ACL.)*
 
 # Run a online check
 
-<img width="1772" alt="grafik" src="https://github.com/user-attachments/assets/3b711c7a-a861-43bb-9ea3-38768b8e9766" />
+<img width="1781" alt="image" src="https://github.com/user-attachments/assets/1a4a1ef6-9fba-4ac2-a6bd-bca9f57e68a2" />
 
 Author: Rainer Tammer · License: GNU GPL v3 (see LICENSE)
