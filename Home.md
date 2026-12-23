@@ -495,6 +495,6 @@ behind your network ACL.)*
 
 # Run a online check
 
-<img width="1781" alt="image" src="https://github.com/user-attachments/assets/1a4a1ef6-9fba-4ac2-a6bd-bca9f57e68a2" />
+<img width="1781" alt="image" src="https://github.com/user-attachments/assets/8ec3f476-938f-4be1-addd-c94220a3d5db" />
 
 Author: Rainer Tammer · License: GNU GPL v3 (see LICENSE)
