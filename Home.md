@@ -491,7 +491,7 @@ behind your network ACL.)*
 
 # Check a certificate
 
-<img width="1772" alt="grafik" src="https://github.com/user-attachments/assets/dd341268-540d-4d11-8cfb-49c5e6d45674" />
+<img width="1781" alt="image" src="https://github.com/user-attachments/assets/050cb9de-7033-45aa-972c-37c217c467a8" />
 
 # Run a online check
 
